@@ -813,3 +813,20 @@ return {
   "ôl": L("back; a track (yn ôl: ago, back)", ["ago", "back", "after", "that"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "drwm": { en: "heavily (in yn drwm)", match: [] },
+  "caffi": { en: "a café", match: ["café"] },
+  "gweli": { en: "see (os gweli di'n dda: please)", match: [] },
+  "wyau": { en: "eggs", match: ["eggs"] },
+  "chilo": { en: "(and) a kilo", match: ["a kilo"] },
+  "phrynu": { en: "buy (paid â phrynu: don't buy)", match: ["buy"] },
+  "nhw'n": { en: "they are", match: [] },
+  "heno": { en: "this evening, tonight", match: ["this evening"] },
+  "brydferth": { en: "beautiful", match: ["beautiful"] },
+  "yfa": { en: "drink!", match: ["drink"] },
+  "chysga": { en: "(and) sleep!", match: ["sleep"] },
+  "aeth": { en: "(he, she) went", match: ["went"] },
+  "dwedodd": { en: "(he, she) said", match: ["said"] },
+});

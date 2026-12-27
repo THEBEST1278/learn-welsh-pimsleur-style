@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 806 recorded so far.
+For a man: these are the forms a man says. 0 of 822 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -996,3 +996,24 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `0e66bc3dff` | Siaradwch! | sha-RAH-duukh! | example for si + vowel: Speak! |  |
 | `95e956a52e` | coffi | KOH-fee | name of c to ch, p to ph, t to th (letter) |  |
 | `ec7b0a67c9` | glaw | glow | name of g to nothing (letter) |  |
+
+## Short texts
+
+| File name | Welsh | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `792b73ddda` | ar agor | ar AH-gor | Signs in town: Open |  |
+| `c630301f71` | ar gau heddiw | ar gigh HEH-dhyoo | Signs in town: Closed today |  |
+| `066fb4a6d9` | allanfa | a-HLAN-vah | Signs in town: Exit |  |
+| `a8d6b4debf` | tŷ bach | tee bahkh | Signs in town: Toilet |  |
+| `d9c8242d13` | fferyllfa | fe-RUHHL-vah | Signs in town: Pharmacy |  |
+| `572ba97a28` | shwmae! mae'n ddrwg gen i, dw i'n hwyr. | SHUU-migh! mighn dhroog gen ee, doo een hooyr. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `c4a162f376` | mae'n bwrw glaw yn drwm. | mighn BUUR-oo glow uhn druum. | A friend who's late: It's raining a lot. |  |
+| `09a9a85d6d` | dw i ar y bws. | doo ee ar uh buus. | A friend who's late: I'm on the bus. |  |
+| `9f8efd751c` | bydda i yn y caffi mewn deg munud. | BUH-dhah ee uhn uh KAH-fee meh-oon dehg MEE-nid. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `2ee14424ed` | dw i eisiau bwyd! wela i di! | doo ee ISH-eh booyd! WEL-ah ee dee! | A friend who's late: I'm very hungry! See you soon! |  |
+| `1b5e696d83` | un diwrnod aeth Siân i'r farchnad. | een DYOOR-nod ighth shahn eer VARKH-nad. | The lost wallet: One day Siân went to the market. |  |
+| `5fca4bff0e` | yn sydyn dwedodd hi: "ble mae fy waled?" | uhn SUH-din DWEH-dodh hee: "bleh migh vuh WAL-ed?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `1961786383` | roedd hi'n poeni. | roydh heen POY-nee. | The lost wallet: She was very worried. |  |
+| `c57e824b8f` | dwedodd dyn: "eich waled chi yw hon?" | DWEH-dodh deen: "aykh WAL-ed khee yoo hon?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `a212041971` | "ie! diolch!" dwedodd Siân. | "EE-eh! DEE-olkh!" DWEH-dodh shahn. | The lost wallet: “Yes! Thank you!” said Siân. |  |
+| `9e841c7349` | yn y diwedd roedd hi'n hapus. "diolch i Dduw!" | uhn uh DEE-wedh roydh heen HAP-is. "DEE-olkh ee dhyoo!" | The lost wallet: In the end she was happy. “Thank God!” |  |

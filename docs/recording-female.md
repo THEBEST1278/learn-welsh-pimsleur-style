@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 806 recorded so far.
+For a woman: these are the forms a woman says. 0 of 839 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -996,3 +996,41 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `0e66bc3dff` | Siaradwch! | sha-RAH-duukh! | example for si + vowel: Speak! |  |
 | `95e956a52e` | coffi | KOH-fee | name of c to ch, p to ph, t to th (letter) |  |
 | `ec7b0a67c9` | glaw | glow | name of g to nothing (letter) |  |
+
+## Short texts
+
+| File name | Welsh | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `792b73ddda` | ar agor | ar AH-gor | Signs in town: Open |  |
+| `c630301f71` | ar gau heddiw | ar gigh HEH-dhyoo | Signs in town: Closed today |  |
+| `066fb4a6d9` | allanfa | a-HLAN-vah | Signs in town: Exit |  |
+| `a8d6b4debf` | tŷ bach | tee bahkh | Signs in town: Toilet |  |
+| `d9c8242d13` | fferyllfa | fe-RUHHL-vah | Signs in town: Pharmacy |  |
+| `f2fd4532a4` | helô! Megan ydw i. | he-LOH! MEH-gan UH-doo ee. | Megan introduces herself: Hello! My name is Megan. |  |
+| `c44b18db88` | dw i'n byw yng Nghaerdydd. | doo een byoo uhng NGHIGHR-didh. | Megan introduces herself: I live in Cardiff. |  |
+| `0537408b7f` | dw i'n dri deg oed, ac athrawes ydw i. | doo een dree dehg oyd, ak ath-ROW-es UH-doo ee. | Megan introduces herself: I'm thirty, and I'm a teacher. |  |
+| `a3b7b0db85` | dw i'n briod, ac mae dau o blant gyda fi. | doo een BREE-od, ak migh digh oh blant GUH-dah vee. | Megan introduces herself: I'm married and I have two children. |  |
+| `3f1e9bcefb` | dw i'n hoffi cerddoriaeth. | doo een HOH-fee ker-DHOR-yighth. | Megan introduces herself: I like music. |  |
+| `0b1ad764fd` | cer i'r farchnad, os gweli di'n dda. | ker eer VARKH-nad, os GWEL-ee deen dhah. | A shopping list: Please go to the market. |  |
+| `6c0b748159` | dyn ni angen bara, llaeth ac wyau. | deen nee ANG-en BAR-ah, hlighth ak WUH-igh. | A shopping list: We need bread, milk and eggs. |  |
+| `6e9f66c9c1` | a chilo o domatos. | ah KHEE-loh oh do-MAT-os. | A shopping list: And a kilo of tomatoes. |  |
+| `ede3b8a4c9` | paid â phrynu pysgod: maen nhw'n rhy ddrud. | pighd ah FRUH-nee PUHS-god: mighn nhoon hree dhreed. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `5403271316` | diolch! wela i di heno. | DEE-olkh! WEL-ah ee dee HEN-oh. | A shopping list: Thank you! See you this evening. |  |
+| `a2ab27c7d6` | shwmae! dw i yn Abertawe nawr. | SHUU-migh! doo ee uhn a-ber-TOW-eh nowr. | A message from Swansea: Hi! I'm in Swansea now. |  |
+| `f005845dd5` | dyma fy nhro cyntaf i yma, ac mae'n brydferth. | DUH-mah vuh nhroh KUHN-tav ee UH-mah, ak mighn BRUHD-verth. | A message from Swansea: This is my first time here, and it's very beautiful. |  |
+| `b8c03b24d9` | es i i'r amgueddfa ddoe. | ehs ee eer am-GEE-edh-vah dhoy. | A message from Swansea: Yesterday I went to the museum. |  |
+| `68c4877b4b` | mae'r bwyd yn flasus iawn, ac mae'n rhad. | mighr booyd uhn VLAH-sis yown, ak mighn hrahd. | A message from Swansea: The food is very good, and it's cheap. |  |
+| `8559828dfd` | bydd hi'n bwrw glaw yfory, felly dw i'n aros yn y gwesty. | beedh heen BUUR-oo glow uh-VOR-ee, VEHL-ee doo een AR-os uhn uh GWES-tee. | A message from Swansea: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `5e08581b78` | dw i'n dy golli di! | doo een duh GOHL-ee dee! | A message from Swansea: I miss you! |  |
+| `d1dfddf718` | helô, cariad! sut wyt ti heddiw? | he-LOH, KAR-yad! sit ooyt tee HEH-dhyoo? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `7c1d4c4600` | mae Mam yn dweud bod gwres arnat ti. | migh mam uhn dwayd bohd gwrehs AR-nat tee. | A message from Grandma: Your mum says you have a fever. |  |
+| `1c02916ec4` | yfa de a chysga lawer. | UH-vah deh ah KHUHS-gah LAW-er. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `e9b272fcb3` | paid â mynd i'r gwaith yfory. | pighd ah minnd eer gwighth uh-VOR-ee. | A message from Grandma: Don't go to work tomorrow. |  |
+| `e59f176598` | dw i'n gweddïo drosot ti. | doo een gwe-DHEE-oh DROH-sot tee. | A message from Grandma: I'm praying for you. |  |
+| `9296b15907` | brysia wella! Duw a dy fendithio! | BRUH-shah WEHL-ah! dyoo ah duh ven-DITH-yoh! | A message from Grandma: Get well soon. God bless you! |  |
+| `1b5e696d83` | un diwrnod aeth Siân i'r farchnad. | een DYOOR-nod ighth shahn eer VARKH-nad. | The lost wallet: One day Siân went to the market. |  |
+| `5fca4bff0e` | yn sydyn dwedodd hi: "ble mae fy waled?" | uhn SUH-din DWEH-dodh hee: "bleh migh vuh WAL-ed?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `1961786383` | roedd hi'n poeni. | roydh heen POY-nee. | The lost wallet: She was very worried. |  |
+| `c57e824b8f` | dwedodd dyn: "eich waled chi yw hon?" | DWEH-dodh deen: "aykh WAL-ed khee yoo hon?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `a212041971` | "ie! diolch!" dwedodd Siân. | "EE-eh! DEE-olkh!" DWEH-dodh shahn. | The lost wallet: “Yes! Thank you!” said Siân. |  |
+| `9e841c7349` | yn y diwedd roedd hi'n hapus. "diolch i Dduw!" | uhn uh DEE-wedh roydh heen HAP-is. "DEE-olkh ee dhyoo!" | The lost wallet: In the end she was happy. “Thank God!” |  |
