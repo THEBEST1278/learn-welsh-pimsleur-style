@@ -122,7 +122,7 @@ window.COURSE = {
         I("may-i", "may I come in?", "Ga i ddod i mewn?"),
         I("need-help", "I need help", "Dw i angen help."),
         I("do-you-have", "do you have water? (politely)", "Oes dŵr gyda chi?"),
-        I("want-coffee", "would you like some coffee? (to a friend)", "Wyt ti eisiau coffi?", "[Eisiau], to want, is written long and said short: ISH-eh."),
+        I("want-coffee", "would you like some coffee? (to a friend)", "Wyt ti eisiau coffi?", "[Eisiau], to want: these voices say it in full, AY-shigh. In everyday talk you will also hear it short: ISH-eh."),
         I("i-like-it", "I like it", "Dw i'n ei hoffi fe."),
         I("like-coffee", "I like coffee", "Dw i'n hoffi coffi."),
         I("dont-like", "I don't like it", "Dw i ddim yn ei hoffi fe."),

@@ -10,11 +10,12 @@
   const upper = s => String(s).toUpperCase();
   // Words the rules get wrong: borrowed words, names, and small words said their own way.
   const SAID = {
+    "tywydd": "TOW-idh", "bywyd": "BOW-id", "anghywir": "ang-HOW-ir", "clywed": "KLOW-ed", "wyau": "OOY-igh",
     "gwynion": "GWIN-yon", "y": "uh", "nghariad": "NGHAR-yad", "cysgu": "KUHS-gee", "gorwedd": "GOR-wedh",
     "iaith": "yighth", "sanctaidd": "SANK-tighdh", "daioni": "digh-OH-nee", "yr": "uhr", "yn": "uhn",
     "yng": "uhng", "ym": "uhm", "fy": "vuh", "dy": "duh", "cymraeg": "kuhm-RIGHG", "gymraeg": "guhm-RIGHG",
     "prynhawn": "prin-HOWN", "amhosib": "am-HOH-sib", "mwynhau": "mooyn-HIGH", "fwynhau": "vooyn-HIGH",
-    "mwynha": "mooyn-HAH", "mwynhewch": "mooyn-HEH-ookh", "anghofiais": "ang-HOV-yighs", "anghywir": "ang-HUH-wir",
+    "mwynha": "mooyn-HAH", "mwynhewch": "mooyn-HEH-ookh", "anghofiais": "ang-HOV-yighs",
     "arhoswch": "ar-HOH-suukh", "gwlân": "gwlahn", "gwna": "gnah", "gwnewch": "GNEH-ookh", "wna": "nah",
     "wnawn": "nown", "wnes": "nehs", "wnest": "nehst", "wneud": "nayd", "gwneud": "gnayd", "gwrando": "GRAN-doh",
     "gwres": "gwrehs", "gwraig": "gwrighg", "ngwraig": "ngwrighg", "wraig": "wrighg", "wragedd": "WRAH-gedh",
@@ -33,7 +34,7 @@
     "cyfrifiadur": "kuh-vriv-YAH-dir", "nghyfrifiadur": "nghuh-vriv-YAH-dir", "athrawes": "ath-ROW-es",
     "llongyfarchiadau": "hlon-guh-varkh-YAH-digh", "dangoswch": "dan-GOH-suukh", "amgueddfa": "am-GEE-edh-vah",
     "gynwysedig": "guhn-ooy-SED-ig", "rhywbeth": "HRUH-beth", "winwns": "WIN-uuns", "wyntog": "WIN-tog",
-    "gwyntog": "GWIN-tog", "ewythr": "EH-withr", "eisiau": "ISH-eh", "shwmae": "SHUU-migh",
+    "gwyntog": "GWIN-tog", "ewythr": "EH-withr", "eisiau": "AY-shigh", "shwmae": "SHUU-migh",
     "ystafell": "uhs-TAV-ehl", "dafarn": "DAV-arn", "tafarn": "TAV-arn", "bychain": "BUH-khighn",
     "gwahanol": "gwa-HAN-ol", "gwahaniaeth": "gwa-HAN-yighth", "abertawe": "a-ber-TOW-eh", "hynny": "HUHN-ee",
   };

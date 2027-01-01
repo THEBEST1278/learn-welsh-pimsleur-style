@@ -130,7 +130,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `8e5825390a` | Arian | AR-yan | example in the note for: only cash |  |
 | `df1f3eba7c` | Y bil, os gwelwch yn dda. | uh beel, os GWEL-uukh uhn dhah. | the bill, please! |  |
 | `fc727afb4d` | Ga i dderbynneb? | gah ee dher-BUH-neb? | can I have a receipt? |  |
-| `f4868bff74` | Dw i ddim eisiau bag. | doo ee dhim ISH-eh bag. | I don't want a bag |  |
+| `f4868bff74` | Dw i ddim eisiau bag. | doo ee dhim AY-shigh bag. | I don't want a bag |  |
 | `ac2129ee48` | Cadwch y newid! | KAH-duukh uh NEW-id! | keep the change! |  |
 | `1aaffd5fb4` | Does dim arian gyda fi. | doys dim AR-yan GUH-dah vee. | I don't have any money |  |
 | `8a84fcb208` | gen i | gen ee | example in the note for: I don't have any money |  |
@@ -160,14 +160,14 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `c739cee78c` | Ga i ddod i mewn? | gah ee dhohd ee meh-oon? | may I come in? |  |
 | `39963a7101` | Dw i angen help. | doo ee ANG-en help. | I need help |  |
 | `e4d6062cfa` | Oes dŵr gyda chi? | oys door GUH-dah khee? | do you have water? (politely) |  |
-| `ed13c2726b` | Wyt ti eisiau coffi? | ooyt tee ISH-eh KOH-fee? | would you like some coffee? (to a friend) |  |
-| `13a925f375` | Eisiau | ISH-eh | example in the note for: would you like some coffee? (to a friend) |  |
+| `ed13c2726b` | Wyt ti eisiau coffi? | ooyt tee AY-shigh KOH-fee? | would you like some coffee? (to a friend) |  |
+| `13a925f375` | Eisiau | AY-shigh | example in the note for: would you like some coffee? (to a friend) |  |
 | `da452baa33` | Dw i'n ei hoffi fe. | doo een ay HOH-fee veh. | I like it |  |
 | `0543a06047` | Dw i'n hoffi coffi. | doo een HOH-fee KOH-fee. | I like coffee |  |
 | `b1758d4937` | Dw i ddim yn ei hoffi fe. | doo ee dhim uhn ay HOH-fee veh. | I don't like it |  |
 | `4b02d5102e` | Rhaid i fi fynd. | hrighd ee vee vinnd. | I have to go |  |
-| `8f9be9825b` | Dw i eisiau mynd adre. | doo ee ISH-eh minnd AD-reh. | I want to go home |  |
-| `208b85823a` | Dere i mewn! Wyt ti eisiau coffi? | DER-eh ee meh-oon! ooyt tee ISH-eh KOH-fee? | conversation: Come in! Would you like some coffee? |  |
+| `8f9be9825b` | Dw i eisiau mynd adre. | doo ee AY-shigh minnd AD-reh. | I want to go home |  |
+| `208b85823a` | Dere i mewn! Wyt ti eisiau coffi? | DER-eh ee meh-oon! ooyt tee AY-shigh KOH-fee? | conversation: Come in! Would you like some coffee? |  |
 | `74f1f267e5` | Dim diolch. Ga i ddŵr? | dim DEE-olkh. gah ee dhoor? | conversation: No, thank you. Can I have some water? |  |
 | `e1520e7365` | Dyma ddŵr. Oes amser gyda ti? Awn ni i'r sinema? | DUH-mah dhoor. oys AM-ser GUH-dah tee? own nee eer SIN-e-mah? | conversation: Here's some water. Do you have time? Shall we go to the cinema? |  |
 | `691722d04d` | Dw i'n hoffi ffilmiau, ond does dim amser gyda fi heddiw. | doo een HOH-fee FILM-yigh, ond doys dim AM-ser GUH-dah vee HEH-dhyoo. | conversation: I like films, but I don't have time today. |  |
@@ -196,7 +196,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `4303527889` | Dw i'n dod o Abertawe. Ble dych chi'n mynd? | doo een dohd oh a-ber-TOW-eh. bleh deekh kheen minnd? | conversation: I'm from Swansea. Where are you going? |  |
 | `111fc13c34` | Dw i'n mynd i Abertawe hefyd. | doo een minnd ee a-ber-TOW-eh HEH-vid. | conversation: I'm going to Swansea too. |  |
 | `336df92d2f` | Wir? Pam? | weer? pam? | conversation: Really? Why? |  |
-| `e73315aafc` | Dw i ar fy ngwyliau. Dw i eisiau gweld y dref. | doo ee ar vuh NGOOYL-yigh. doo ee ISH-eh gweld uh drehv. | conversation: I'm on holiday. I want to see the town. |  |
+| `e73315aafc` | Dw i ar fy ngwyliau. Dw i eisiau gweld y dref. | doo ee ar vuh NGOOYL-yigh. doo ee AY-shigh gweld uh drehv. | conversation: I'm on holiday. I want to see the town. |  |
 | `7c05e5f8e3` | Beth yw hwn? Llyfr? | behth yoo huun? HLUH-vir? | conversation: What is this? A book? |  |
 | `99d56f19ff` | Ie, llyfr Cymraeg. | EE-eh, HLUH-vir kuhm-RIGHG. | conversation: Yes, a Welsh book. |  |
 
@@ -233,7 +233,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 
 | File name | Welsh | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `5c4c2d203b` | Dw i eisiau bwyd. | doo ee ISH-eh booyd. | I'm hungry |  |
+| `5c4c2d203b` | Dw i eisiau bwyd. | doo ee AY-shigh booyd. | I'm hungry |  |
 | `4449f74396` | Mae syched arna i. | migh SUH-khed AR-nah ee. | I'm thirsty |  |
 | `ed9db2fbb6` | Mwynhewch! | mooyn-HEH-ookh! | enjoy! (politely) |  |
 | `2e185ac630` | Bara. | BAR-ah. | bread |  |
@@ -253,7 +253,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `6fa059b5c5` | fferins | FER-ins | example in the note for: sweets |  |
 | `994ef178aa` | da-da | dah-dah | example in the note for: sweets |  |
 | `75fa012599` | Mae alergedd i gnau gyda fi. | migh a-LER-gedh ee gnigh GUH-dah vee. | I'm allergic to nuts |  |
-| `49f6e5f20c` | Wyt ti eisiau bwyd? | ooyt tee ISH-eh booyd? | conversation: Are you hungry? |  |
+| `49f6e5f20c` | Wyt ti eisiau bwyd? | ooyt tee AY-shigh booyd? | conversation: Are you hungry? |  |
 | `742fd8bfb3` | Ydw, yn fawr! | UH-doo, uhn vowr! | conversation: Yes, very! |  |
 | `4a60044a3c` | Cawl, cyw iâr, llysiau. Wyt ti'n bwyta cig? | kowl, kyoo yahr, HLUH-shigh. ooyt teen BOOY-tah keeg? | conversation: Soup, chicken, vegetables. Do you eat meat? |  |
 | `4d3e029c26` | Ydw. Dw i'n hoffi cyw iâr yn fawr. | UH-doo. doo een HOH-fee kyoo yahr uhn vowr. | conversation: I do. I like chicken a lot. |  |
@@ -543,7 +543,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `54e2023003` | Mae'r haul yn gwenu. | mighr highl uhn GWEN-ee. | the sun is shining |  |
 | `70ddcc5d19` | Mae storm yn dod. | migh storm uhn dohd. | a storm is coming |  |
 | `c8da90cf9f` | Fydd hi'n bwrw glaw yfory? | veedh heen BUUR-oo glow uh-VOR-ee? | will it rain tomorrow? |  |
-| `e44b6f1fbc` | Sut mae'r tywydd yno? | sit mighr TUH-widh UH-noh? | how is the weather there? |  |
+| `e44b6f1fbc` | Sut mae'r tywydd yno? | sit mighr TOW-idh UH-noh? | how is the weather there? |  |
 | `45004cba58` | Mae'n boeth iawn! | mighn boyth yown! | conversation: It's very hot! |  |
 | `564cf79f64` | Mae'n bwrw glaw yma. Mae'n oer. | mighn BUUR-oo glow UH-mah. mighn oyr. | conversation: It's raining here. It's cold. |  |
 | `efeac2e4bb` | Iawn. Fydd hi'n bwrw glaw yno yfory? | yown. veedh heen BUUR-oo glow UH-noh uh-VOR-ee? | conversation: All right. Will it rain there tomorrow? |  |
@@ -557,7 +557,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `e803e92c21` | Dw i wedi blino. | doo ee WEH-dee BLEE-noh. | I'm tired |  |
 | `12a93adb76` | Dw i'n drist. | doo een drist. | I'm sad |  |
 | `d0f1112b99` | Dw i wedi diflasu. | doo ee WEH-dee di-VLAH-see. | I'm bored |  |
-| `158ec8064e` | Dw i eisiau cysgu. | doo ee ISH-eh KUHS-gee. | I'm sleepy |  |
+| `158ec8064e` | Dw i eisiau cysgu. | doo ee AY-shigh KUHS-gee. | I'm sleepy |  |
 | `ded66473bf` | Dw i'n poeni. | doo een POY-nee. | I'm worried |  |
 | `9b5eeacbc0` | Mae ofn arna i. | migh ovn AR-nah ee. | I'm scared |  |
 | `9a889b4353` | Paid â phoeni! | pighd ah FOY-nee! | don't worry! (to a friend) |  |
@@ -610,11 +610,11 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `ad28521bdc` | Arhoswch funud, os gwelwch yn dda. | ar-HOH-suukh VEE-nid, os GWEL-uukh uhn dhah. | wait a moment, please |  |
 | `1944c132a9` | Ffonia fi! | FON-yah vee! | call me (to a friend) |  |
 | `58cf1caf46` | Siaradwch yn uwch, os gwelwch yn dda. | sha-RAH-duukh uhn yookh, os GWEL-uukh uhn dhah. | please speak louder |  |
-| `36bd18f3fe` | Rhif anghywir. | hreev ang-HUH-wir. | wrong number |  |
+| `36bd18f3fe` | Rhif anghywir. | hreev ang-HOW-ir. | wrong number |  |
 | `249d14b4e0` | Anfona i neges atat ti. | an-VON-ah ee NEH-ges AT-at tee. | I'll send you a message (to a friend) |  |
 | `0072a3061f` | Mae'r batri wedi marw. | mighr BAT-ree WEH-dee MAR-oo. | the battery is dead |  |
 | `4f7492b5ea` | Ffonia i wedyn. | FON-yah ee WEH-din. | I'll call later |  |
-| `ad8a3acb8f` | Dw i ddim yn eich clywed chi. | doo ee dhim uhn aykh KLUH-wed khee. | I can't hear you (politely) |  |
+| `ad8a3acb8f` | Dw i ddim yn eich clywed chi. | doo ee dhim uhn aykh KLOW-ed khee. | I can't hear you (politely) |  |
 | `20b69affb3` | Iawn, hwyl! | yown, hooyl! | OK, bye! (to a friend) |  |
 | `fd21a56335` | Helô, ga i siarad â Siân? | he-LOH, gah ee SHAR-ad ah shahn? | conversation: Hello, can I speak to Siân? |  |
 | `f426b443d4` | Megan sy 'ma, ffrind iddi hi. | MEH-gan see 'mah, frind EE-dhee hee. | conversation: It's Megan, a friend of hers. |  |
@@ -934,7 +934,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `a0d6e174d3` | Er hynny. | er HUHN-ee. | still, all the same |  |
 | `a7b691329c` | Ie, ond pam? | EE-eh, ond pam? | yes, but why? |  |
 | `8ad2191e0c` | Hynny yw… | HUHN-ee yoo… | I mean; that is |  |
-| `c4213459e0` | Fi hefyd. Ond heddiw dw i eisiau te. | vee HEH-vid. ond HEH-dhyoo doo ee ISH-eh teh. | conversation: Me too. But today I want tea. |  |
+| `c4213459e0` | Fi hefyd. Ond heddiw dw i eisiau te. | vee HEH-vid. ond HEH-dhyoo doo ee AY-shigh teh. | conversation: Me too. But today I want tea. |  |
 | `0a951cafc8` | Achos mae pen tost gyda fi. Felly, te gyda mêl. | AH-khos migh pen tost GUH-dah vee. VEHL-ee, teh GUH-dah mehl. | conversation: Because I have a headache. So, tea with honey. |  |
 | `1f02df5f71` | Os oes pen tost gyda ti, cymer hoe! | os oys pen tost GUH-dah tee, KUH-mer hoy! | conversation: If your head hurts, take a rest! |  |
 
@@ -955,7 +955,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `79843f5ab7` | Cwrddais i â llawer o bobl. | KUUR-dhighs ee ah HLAW-er oh BOH-bil. | I met a lot of people |  |
 | `ccdc35a322` | A beth ddigwyddodd wedyn? | ah behth dhig-WUH-dhodh WEH-din? | and then what happened? |  |
 | `b9706197f9` | Dwed y stori wrtha i! | dwehd uh STOR-ee UUR-thah ee! | tell me the story! (to a friend) |  |
-| `bc6f86ee6b` | Dw i eisiau mynd yn ôl yno. | doo ee ISH-eh minnd uhn ohl UH-noh. | I want to go back there |  |
+| `bc6f86ee6b` | Dw i eisiau mynd yn ôl yno. | doo ee AY-shigh minnd uhn ohl UH-noh. | I want to go back there |  |
 | `4e507ba524` | A dyna ddiwedd y stori. | ah DUH-nah DHEE-wedh uh STOR-ee. | and that's the end of the story |  |
 | `1a6e997911` | A beth ddigwyddodd wedyn? Dwed! | ah behth dhig-WUH-dhodh WEH-din? dwehd! | conversation: And then what happened? Tell me! |  |
 | `734a89bccf` | Yn gyntaf roedd hi'n braf. Yn sydyn dechreuodd hi fwrw glaw. | uhn GUHN-tav roydh heen brahv. uhn SUH-din de-KHRAY-odh hee VUUR-oo glow. | conversation: First the weather was fine. Suddenly it started to rain. |  |
@@ -1012,7 +1012,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `a3b7b0db85` | dw i'n briod, ac mae dau o blant gyda fi. | doo een BREE-od, ak migh digh oh blant GUH-dah vee. | Megan introduces herself: I'm married and I have two children. |  |
 | `3f1e9bcefb` | dw i'n hoffi cerddoriaeth. | doo een HOH-fee ker-DHOR-yighth. | Megan introduces herself: I like music. |  |
 | `0b1ad764fd` | cer i'r farchnad, os gweli di'n dda. | ker eer VARKH-nad, os GWEL-ee deen dhah. | A shopping list: Please go to the market. |  |
-| `6c0b748159` | dyn ni angen bara, llaeth ac wyau. | deen nee ANG-en BAR-ah, hlighth ak WUH-igh. | A shopping list: We need bread, milk and eggs. |  |
+| `6c0b748159` | dyn ni angen bara, llaeth ac wyau. | deen nee ANG-en BAR-ah, hlighth ak OOY-igh. | A shopping list: We need bread, milk and eggs. |  |
 | `6e9f66c9c1` | a chilo o domatos. | ah KHEE-loh oh do-MAT-os. | A shopping list: And a kilo of tomatoes. |  |
 | `ede3b8a4c9` | paid â phrynu pysgod: maen nhw'n rhy ddrud. | pighd ah FRUH-nee PUHS-god: mighn nhoon hree dhreed. | A shopping list: Don't buy fish: it's too expensive. |  |
 | `5403271316` | diolch! wela i di heno. | DEE-olkh! WEL-ah ee dee HEN-oh. | A shopping list: Thank you! See you this evening. |  |

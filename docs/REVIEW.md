@@ -35,6 +35,9 @@ These are the phrases the author is least sure of:
 | the guide | Southern *u* as ee, and *y* as uh or ee: right in every word? |
 | `my-name` | *{Rhys|Megan} ydw i* |
 | `shwmae` | As people say it today? |
+| `want-coffee` | *eisiau*: the guide follows the computer voices, AY-shigh. Is ISH-eh what people say in the south? |
+| `boss` | *Fy mòs*: is it written this way? (The voices get it as *môs*: they spell *mòs* out.) |
+| *tywydd*, *bywyd*, *clywed*, *anghywir* | The guide says TOW-idh, BOW-id, KLOW-ed, ang-HOW-ir, as the voices do: right for the south? |
 | `need-help`, `need-doctor`, `taxi` | *Dw i angen …*: natural in the south, or *mae angen … arna i*? |
 | `allergic` | *Mae alergedd i gnau gyda fi* |
 | `im-thirty` | *Dw i'n dri deg oed* |
